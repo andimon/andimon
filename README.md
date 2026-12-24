@@ -1,8 +1,9 @@
 # Hi, I'm Andre 👋
 
-Backend engineer from Żejtun, Malta. I work mostly with **Elixir** and **Phoenix**.
+Backend engineer from Żejtun, Malta. I work mostly with **Elixir** and **Phoenix**. But I am open to learning and working with other technologies.
 
-I care about code that explains itself, tests that each check one thing, and error messages that say why something failed.
+I care about code that explains itself.
+
 
 ## Some projects
 
